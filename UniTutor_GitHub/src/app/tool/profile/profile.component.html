@@ -1,0 +1,36 @@
+<div id="profile" [ngClass]="{'active': show, 'idle' : !show}">
+    <div id="profile-content">
+        <input #nameInput placeholder="Name">
+        <input #surnameInput placeholder="Surname">
+        <input #emailInput placeholder="Email you wish to be contacted with">
+        <input #courseInput placeholder="Your course">
+        <textarea #descriptionInput placeholder="Short description about yourself and what you are looking for"></textarea>
+        <button (click) = "onTutorClick()"
+        mat-flat-button color="theme2">I want to be a tutor</button><p></p>
+        <div *ngIf="isTutor()">
+            <input #subjectInput placeholder="Subject that you want to teach">
+            <input #priceInput placeholder="Price/H">
+            <button (click) = "continueAsTutorClick(
+                nameInput, 
+                surnameInput,
+                emailInput,
+                courseInput,
+                subjectInput,
+                priceInput,
+                descriptionInput)"
+            mat-flat-button color="theme1">Continue</button>
+        </div>
+        <div *ngIf="isStudent()">
+            <button (click) = "continueAsStudentClick(
+                nameInput, 
+                surnameInput,
+                emailInput,
+                courseInput,
+                descriptionInput
+            )"
+            mat-flat-button color="theme1">Continue</button>
+        </div>
+        
+
+    </div>
+</div>

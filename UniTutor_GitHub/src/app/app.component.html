@@ -1,0 +1,18 @@
+<div id="nav-bar">
+  <div id="nav-bar-content">
+    <div id="nav-bar-left">
+      <div style="font-size: 1.5em" class="nav-bar-items"><b>UniTutor</b></div>
+  
+    </div>
+    <div id="nav-bar-right">
+      <div class="nav-bar-items">Menu</div>
+      <div *ngIf="loggedIn() && userHasProfile "class="nav-bar-items">{{userDocument.publicName}}</div>
+      <div *ngIf="loggedIn()" (click) = "onLogoutClick()" class="nav-bar-items">logout</div>
+  
+    </div>
+  </div>
+</div>
+
+<router-outlet></router-outlet>
+
+<app-profile [show] = "loggedIn() && !userHasProfile"></app-profile>

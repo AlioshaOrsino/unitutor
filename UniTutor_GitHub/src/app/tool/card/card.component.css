@@ -1,0 +1,28 @@
+#tutors-content {
+    
+    width: 61.7%;
+    margin-left: 19.15%;
+    margin-right: 19.15%;
+    max-width: 30em;
+    padding: 1.5em;
+}
+
+img {
+    margin-left: 5%;
+    margin-right: 5%;
+    width: 80%;
+    height: 80%;
+    object-fit: cover;
+  }
+
+#price p{
+    margin-left: auto; 
+    margin-right: 0;
+    font-size: 1.5em;
+    text-align: right;
+}
+
+.mat-theme1{
+    background-color: #ffdf00;
+    color: black;
+}

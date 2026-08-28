@@ -1,0 +1,26 @@
+<mat-card id="tutors-content">
+    <img met-card-image src="assets/icon.png" >
+    <mat-card-content>
+        <div id="name">
+            <br> <p style="font-size: 1.5em;"><b>{{tutorData?.publicName}} {{tutorData?.publicSurname}} </b> </p>
+        </div>
+
+        <div>
+            <p style="color: #108480;"><b>My course is: </b> </p>
+            {{tutorData?.publicCourse}} <br><br>
+        </div>
+        <div>
+            <p style="color: #108480;"><b>I teach:</b> </p>
+            {{tutorData?.publicSubject}}
+        </div>
+        <div id="price">
+            <p>
+                <b>{{tutorData?.publicPrice}}/H</b>
+            </p>
+            
+        </div>
+        <button class="endButton" mat-flat-button color="theme1">Details</button>
+
+    </mat-card-content>
+
+</mat-card>

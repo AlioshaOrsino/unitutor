@@ -1,0 +1,33 @@
+<div id="nav-bar">
+    <div id="nav-bar-content">
+      <div id="nav-bar-left">
+        <div style="font-size: 1.5em" class="nav-bar-items"><b>UniTutor</b></div>
+    
+      </div>
+      <div id="nav-bar-right">
+        <div (click) ="onSearchClick()" class="nav-bar-items" style="text-align: center;">Search for Tutor</div>
+        <div (click) = "onProfileClick()" class="nav-bar-items">Profile</div>
+        <div *ngIf="loggedIn()" (click) = "onLogoutClick()" class="nav-bar-items">Logout</div>
+    
+      </div>
+    </div>
+  </div>
+  <div id="main-page-landing">
+    <div id="landing-centre">
+        <div id="landing-content">
+            <h1>Find a tutor</h1>            
+            <p>
+                Find student in your University that can teach what you need for your course.
+            </p>
+            <div>
+                <input placeholder="Search a subject">
+                <button mat-flat-button color="theme2">Search</button>
+            </div>          
+            
+        </div>
+    </div>
+</div>
+<div id="tutors-container">
+  <app-card *ngFor="let tutor of tutors" [tutorData]="tutor"></app-card>
+</div>
+  

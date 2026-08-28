@@ -1,0 +1,49 @@
+<div id="nav-bar">
+    <div id="nav-bar-content">
+      <div id="nav-bar-left">
+        <div style="font-size: 1.5em" class="nav-bar-items"><b>UniTutor</b></div>
+    
+      </div>
+      <div id="nav-bar-right">
+        <div (click) ="onSearchClick()" class="nav-bar-items" style="text-align: center;">Search for Tutor</div>
+        <div (click) = "onProfileClick()" class="nav-bar-items">Profile</div>
+        <div *ngIf="loggedIn()" (click) = "onLogoutClick()" class="nav-bar-items">Logout</div>
+    
+      </div>
+    </div>
+  </div>
+
+  <div id="profile-page">
+    <div id="profile-page-landing">
+        <div id="landing-left">
+            <div id="landing-content">
+                <div>
+                    <img src="assets/icon.png" alt="">
+                    <div class="center">
+                        <button id = "endbutton" mat-raised-button color="theme1">Upload picture</button>
+                      </div>
+                    
+                </div>   
+                <div>
+                    
+                </div>          
+            </div>
+        </div>
+        <div id="landing-right">
+            <div id="landing-content">
+                <h1>{{userData?.publicName}} {{userData?.publicSurname}} </h1>            
+                <p>
+                    Course: {{userData?.publicCourse}}
+                </p><br><br>
+                <p>
+                    {{userData?.description}}
+                </p><br><br>
+
+                <div>
+                    
+                </div>          
+                
+            </div>
+        </div>
+    </div>
+</div>
